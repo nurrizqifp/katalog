@@ -1,0 +1,14 @@
+node_modules
+vendor
+.git
+.github
+.env
+Dockerfile
+docker-compose.yml
+storage/*.key
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*.php
+storage/logs/*.log
+bootstrap/cache/*.php
+public/build

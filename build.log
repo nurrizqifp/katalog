@@ -1,0 +1,67 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.68kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/composer:2.7
+#2 DONE 1.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 282B done
+#3 DONE 0.0s
+
+#4 [composer_builder 1/6] FROM docker.io/library/composer:2.7@sha256:cb3483dc851665462a66c59982577dfbbde0ae2059e8b5550c2f49f44b8c333e
+#4 resolve docker.io/library/composer:2.7@sha256:cb3483dc851665462a66c59982577dfbbde0ae2059e8b5550c2f49f44b8c333e 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 3.89kB done
+#5 DONE 0.0s
+
+#6 [composer_builder 2/6] WORKDIR /app
+#6 CACHED
+
+#7 [composer_builder 3/6] COPY composer.json composer.lock* ./
+#7 CACHED
+
+#8 [composer_builder 4/6] RUN composer install --no-dev --no-scripts --no-autoloader --prefer-dist || composer update --no-dev --no-scripts --no-autoloader --prefer-dist
+#8 CACHED
+
+#9 [composer_builder 5/6] COPY . .
+#9 DONE 0.1s
+
+#10 [composer_builder 6/6] RUN composer dump-autoload --optimize
+#10 0.539 Generating optimized autoload files
+#10 1.398 > Illuminate\Foundation\ComposerScripts::postAutoloadDump
+#10 1.406 > @php artisan package:discover --ansi
+#10 1.465 
+#10 1.470 In PackageManifest.php line 179:
+#10 1.470                                                                     
+#10 1.470   The /app/bootstrap/cache directory must be present and writable.  
+#10 1.470                                                                     
+#10 1.470 
+#10 1.473 Script @php artisan package:discover --ansi handling the post-autoload-dump event returned with error code 1
+#10 ERROR: process "/bin/sh -c composer dump-autoload --optimize" did not complete successfully: exit code: 1
+------
+ > [composer_builder 6/6] RUN composer dump-autoload --optimize:
+0.539 Generating optimized autoload files
+1.398 > Illuminate\Foundation\ComposerScripts::postAutoloadDump
+1.406 > @php artisan package:discover --ansi
+1.465 
+1.470 In PackageManifest.php line 179:
+1.470                                                                     
+1.470   The /app/bootstrap/cache directory must be present and writable.  
+1.470                                                                     
+1.470 
+1.473 Script @php artisan package:discover --ansi handling the post-autoload-dump event returned with error code 1
+------
+Dockerfile:15
+--------------------
+  13 |     RUN composer install --no-dev --no-scripts --no-autoloader --prefer-dist || composer update --no-dev --no-scripts --no-autoloader --prefer-dist
+  14 |     COPY . .
+  15 | >>> RUN composer dump-autoload --optimize
+  16 |     
+  17 |     FROM php:8.3-fpm-alpine AS production
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c composer dump-autoload --optimize" did not complete successfully: exit code: 1

@@ -1,0 +1,143 @@
+db-1  | 2026-03-05 03:19:45+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:45+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:19:45+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:45+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:19:45.708087Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:19:45.708789Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:19:45.726384Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+db-1  | 2026-03-05T03:19:46.187597Z 0 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 729088 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.187661Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.187670Z 0 [ERROR] [MY-012639] [InnoDB] Write to file ./#innodb_redo/#ib_redo13_tmp failed at offset 0, 1048576 bytes should have been written, only 729088 were written. Operating system error number 28. Check that your OS and file system support files of this size. Check also that the disk is not full or a disk quota exceeded.
+db-1  | 2026-03-05T03:19:46.187678Z 0 [ERROR] [MY-012640] [InnoDB] Error number 28 means 'No space left on device'
+db-1  | 2026-03-05T03:19:46.187686Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.214385Z 0 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 729088 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.214447Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.214457Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.241992Z 0 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 729088 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.242045Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.242057Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.269098Z 0 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 729088 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.269152Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.269160Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.296823Z 0 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 724992 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.296882Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.296892Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.324273Z 0 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 724992 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.324334Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.324343Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.344149Z 0 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 724992 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.344204Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.344213Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.357557Z 1 [Warning] [MY-012637] [InnoDB] 1048576 bytes should have been written. Only 724992 bytes written. Retrying for the remaining bytes.
+db-1  | 2026-03-05T03:19:46.357616Z 1 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.357625Z 1 [ERROR] [MY-012267] [InnoDB] Could not set the file size of './ibtmp1'. Probably out of disk space
+db-1  | 2026-03-05T03:19:46.357634Z 1 [ERROR] [MY-012926] [InnoDB] Unable to create the shared innodb_temporary.
+db-1  | 2026-03-05T03:19:46.357640Z 1 [ERROR] [MY-012929] [InnoDB] InnoDB Database creation was aborted with error Generic error. You may need to delete the ibdata1 file before trying to start up again.
+db-1  | 2026-03-05T03:19:46.362336Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.362372Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.371174Z 0 [Warning] [MY-012638] [InnoDB] Retry attempts for writing partial data failed.
+db-1  | 2026-03-05T03:19:46.371248Z 0 [ERROR] [MY-012888] [InnoDB] Cannot resize redo log file ./#innodb_redo/#ib_redo13_tmp to 3 MB (Failed to set size)
+db-1  | 2026-03-05T03:19:46.825136Z 0 [ERROR] [MY-010020] [Server] Data Dictionary initialization failed.
+db-1  | 2026-03-05T03:19:46.825178Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:19:46.825184Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:19:46.825485Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:19:47+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:47+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:19:47+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:47+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:19:47.630047Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:19:47.630119Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:19:47.631138Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:19:47.631143Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:19:47.631197Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:19:47.631314Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:19:48+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:48+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:19:48+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:48+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:19:48.296182Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:19:48.296255Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:19:48.297338Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:19:48.297345Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:19:48.297395Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:19:48.297477Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:19:48+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:49+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:19:49+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:49+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:19:49.168833Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:19:49.168908Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:19:49.169915Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:19:49.169920Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:19:49.169968Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:19:49.170053Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:19:50+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:50+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:19:50+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:50+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:19:50.447132Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:19:50.447261Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:19:50.448310Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:19:50.448316Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:19:50.448361Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:19:50.448447Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:19:52+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:52+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:19:52+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:52+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:19:52.515718Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:19:52.515791Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:19:52.516821Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:19:52.516827Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:19:52.516874Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:19:52.516958Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:19:55+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:56+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:19:56+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:19:56+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:19:56.195715Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:19:56.195784Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:19:56.196742Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:19:56.196748Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:19:56.196794Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:19:56.196875Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:20:05+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:20:05+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:20:05+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:20:05+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:20:05.913225Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:20:05.913296Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 81
+db-1  | 2026-03-05T03:20:05.914332Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:20:05.914338Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:20:05.914381Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:20:05.914460Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:20:18+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:20:19+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:20:19+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:20:19+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:20:19.187435Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:20:19.187513Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:20:19.188504Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:20:19.188510Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:20:19.188565Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:20:19.188657Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:20:47+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:20:47+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:20:47+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:20:48+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:20:48.107252Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:20:48.107323Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:20:48.108306Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:20:48.108311Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:20:48.108358Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:20:48.108439Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
+db-1  | 2026-03-05 03:21:42+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:21:45+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+db-1  | 2026-03-05 03:21:45+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 8.0.45-1.el9 started.
+db-1  | 2026-03-05 03:21:45+00:00 [Note] [Entrypoint]: Initializing database files
+db-1  | 2026-03-05T03:21:45.744008Z 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+db-1  | 2026-03-05T03:21:45.744079Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.0.45) initializing of server in progress as process 80
+db-1  | 2026-03-05T03:21:45.745120Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+db-1  | 2026-03-05T03:21:45.745125Z 0 [ERROR] [MY-013236] [Server] The designated data directory /var/lib/mysql/ is unusable. You can remove all files that the server added to it.
+db-1  | 2026-03-05T03:21:45.745171Z 0 [ERROR] [MY-010119] [Server] Aborting
+db-1  | 2026-03-05T03:21:45.745265Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.0.45)  MySQL Community Server - GPL.
