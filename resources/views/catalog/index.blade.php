@@ -24,7 +24,7 @@
                     <a href="{{ $projectLink }}" {{ $isExternal ? 'target="_blank" rel="noopener"' : '' }} class="card-clickable-area">
                         <div class="card-thumb">
                             @if($project->thumbnail)
-                                <img src="{{ asset('storage/' . $project->thumbnail) }}" alt="{{ $project->title }}" loading="lazy">
+                                <img src="/storage/{{ $project->thumbnail }}" alt="{{ $project->title }}" loading="lazy">
                             @else
                                 <div class="card-thumb-placeholder">&#9676;</div>
                             @endif

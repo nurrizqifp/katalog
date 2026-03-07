@@ -5,6 +5,26 @@
 
 @section('content')
 <div class="container">
+    <div x-data="thumbnailEdit('{{ $project->thumbnail ? '/storage/' . $project->thumbnail : '' }}')" class="detail-hero">
+        <template x-if="previewUrl">
+            <img :src="previewUrl" alt="{{ $project->title }}">
+        </template>
+        <template x-if="!previewUrl">
+            <div class="detail-hero-placeholder">&#9676;</div>
+        </template>
+
+        @if(auth()->check() && auth()->user()->isAdmin())
+            <label class="hero-edit-badge" :style="uploading ? 'opacity:0.5;pointer-events:none;' : ''">
+                <span x-show="!uploading">Ubah Thumbnail</span>
+                <span x-show="uploading">Mengunggah...</span>
+                <input type="file" @change="upload($event, {{ $project->id }})" accept="image/*" style="display:none;">
+            </label>
+            <div x-show="uploading" class="hero-uploading">
+                <span>Mengunggah...</span>
+            </div>
+        @endif
+    </div>
+
     <div class="detail-header">
         <div class="detail-meta" style="margin-bottom:0.75rem;">
             <a href="/" class="btn btn-ghost btn-sm">&larr; Kembali</a>

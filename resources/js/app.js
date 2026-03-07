@@ -38,6 +38,46 @@ Alpine.data('inlineEdit', (initial) => ({
     },
 }));
 
+Alpine.data('thumbnailEdit', (initialUrl) => ({
+    previewUrl: initialUrl,
+    uploading: false,
+    async upload(event, projectId) {
+        const file = event.target.files[0];
+        if (!file) return;
+
+        // Preview locally
+        const reader = new FileReader();
+        reader.onload = (e) => this.previewUrl = e.target.result;
+        reader.readAsDataURL(file);
+
+        this.uploading = true;
+        try {
+            const formData = new FormData();
+            formData.append('thumbnail', file);
+
+            const token = document.querySelector('meta[name="csrf-token"]').getAttribute('content');
+            const resp = await fetch(`/api/projects/${projectId}/thumbnail`, {
+                method: 'POST',
+                headers: {
+                    'X-CSRF-TOKEN': token,
+                    'Accept': 'application/json',
+                },
+                body: formData,
+            });
+
+            if (!resp.ok) throw new Error('Upload failed');
+            const data = await resp.json();
+            this.previewUrl = data.thumbnail_url;
+            // Optional: notify success
+        } catch (e) {
+            alert('Gagal mengunggah thumbnail.');
+            this.previewUrl = initialUrl; // Revert on failure
+        } finally {
+            this.uploading = false;
+        }
+    },
+}));
+
 Alpine.data('commentForm', (projectId, loginUrl) => ({
     body: '',
     submitting: false,

@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Project;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Storage;
 
 class ProjectController extends Controller
 {
@@ -39,5 +40,34 @@ class ProjectController extends Controller
         $project->update($validated);
 
         return response()->json($project);
+    }
+
+    public function updateThumbnail(Request $request, int $id): JsonResponse
+    {
+        if (!auth()->check() || auth()->user()->role !== 'admin') {
+            return response()->json(['message' => 'Forbidden.'], 403);
+        }
+
+        $request->validate([
+            'thumbnail' => ['required', 'image', 'max:2048'], // 2MB max
+        ]);
+
+        $project = Project::findOrFail($id);
+
+        if ($request->hasFile('thumbnail')) {
+            // Delete old thumbnail if exists
+            if ($project->thumbnail) {
+                Storage::disk('public')->delete($project->thumbnail);
+            }
+
+            $path = $request->file('thumbnail')->store('thumbnails', 'public');
+            $project->update(['thumbnail' => $path]);
+        }
+
+        return response()->json([
+            'message' => 'Thumbnail updated successfully.',
+            'thumbnail_url' => '/storage/' . $project->thumbnail,
+            'project' => $project,
+        ]);
     }
 }

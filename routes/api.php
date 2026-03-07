@@ -16,4 +16,5 @@ Route::middleware(['throttle:10,1'])->group(function () {
 
 Route::middleware(['auth:sanctum', 'throttle:10,1'])->group(function () {
     Route::patch('/projects/{id}', [ProjectController::class, 'update']);
+    Route::post('/projects/{id}/thumbnail', [ProjectController::class, 'updateThumbnail']);
 });

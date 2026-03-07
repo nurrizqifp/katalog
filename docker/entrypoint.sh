@@ -26,6 +26,7 @@ cd /var/www/html
 php artisan config:cache
 php artisan route:cache
 php artisan view:cache
+php artisan storage:link --force || true
 
 if [ "${ENABLE_AUTO_MIGRATE}" = "true" ]; then
     php artisan migrate --force
